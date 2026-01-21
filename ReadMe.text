@@ -1,0 +1,9 @@
+Option 2: To run app on iPhone, run below terminal in Terminal and scan QR code through  camera - 
+npx expo start -c
+
+Option 2: Run on iOS Simulator (Mac only) - 
+Requirements-
+    *macOS
+    *Xcode installed
+npx expo start -c
+Then press "i"

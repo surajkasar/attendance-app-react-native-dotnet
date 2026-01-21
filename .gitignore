@@ -1,0 +1,36 @@
+# ========================
+# General
+# ========================
+.DS_Store
+.env
+*.log
+
+# ========================
+# Node / React Native
+# ========================
+node_modules/
+.expo/
+.expo-shared/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ========================
+# .NET / ASP.NET Core
+# ========================
+bin/
+obj/
+*.user
+*.suo
+*.db
+
+# ========================
+# Visual Studio / VS Code
+# ========================
+.vscode/
+.vs/
+
+# ========================
+# Expo
+# ========================
+web-build/
